@@ -1,4 +1,4 @@
-# 🦯 Smart Stick Guardian
+# Smart Stick Guardian
 
 Expo React Native app for visually impaired users — detects when a smart walking
 stick has fallen and immediately alerts via vibration, voice, and push notification.
