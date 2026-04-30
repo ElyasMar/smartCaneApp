@@ -141,3 +141,22 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# React Native / EAS
+android/
+ios/
+
+# Environment variables (your API keys go here, never commit these)
+.env
+.env.local
+
+google-services.json
+GoogleService-Info.plist
+
+firmware/
